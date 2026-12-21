@@ -57,6 +57,7 @@ const nextBtn = document.querySelector('[data-reel="next"]');
 const clips = [
   ["XANA Metaverse", "xana"],
   ["Rift Breach: Survival", "rift-breach"],
+  ["Santa Needs You!", "santa-needs-you"],
   ["Paintball Battle Arena", "paintball"],
   ["Epic War Simulator", "epic-war"],
   ["Border Patrol Police", "border-patrol"],
